@@ -1,0 +1,1502 @@
+[
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 1",
+    "customer_phone": "+5215500000001",
+    "customer_email": "cliente1@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 2",
+    "customer_phone": "+5215500000002",
+    "customer_email": "cliente2@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 3",
+    "customer_phone": "+5215500000003",
+    "customer_email": "cliente3@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 4",
+    "customer_phone": "+5215500000004",
+    "customer_email": "cliente4@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 5",
+    "customer_phone": "+5215500000005",
+    "customer_email": "cliente5@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 6",
+    "customer_phone": "+5215500000006",
+    "customer_email": "cliente6@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 7",
+    "customer_phone": "+5215500000007",
+    "customer_email": "cliente7@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 8",
+    "customer_phone": "+5215500000008",
+    "customer_email": "cliente8@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 9",
+    "customer_phone": "+5215500000009",
+    "customer_email": "cliente9@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 10",
+    "customer_phone": "+5215500000010",
+    "customer_email": "cliente10@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 11",
+    "customer_phone": "+5215500000011",
+    "customer_email": "cliente11@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 12",
+    "customer_phone": "+5215500000012",
+    "customer_email": "cliente12@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 13",
+    "customer_phone": "+5215500000013",
+    "customer_email": "cliente13@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 14",
+    "customer_phone": "+5215500000014",
+    "customer_email": "cliente14@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 15",
+    "customer_phone": "+5215500000015",
+    "customer_email": "cliente15@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 16",
+    "customer_phone": "+5215500000016",
+    "customer_email": "cliente16@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 17",
+    "customer_phone": "+5215500000017",
+    "customer_email": "cliente17@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 18",
+    "customer_phone": "+5215500000018",
+    "customer_email": "cliente18@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 19",
+    "customer_phone": "+5215500000019",
+    "customer_email": "cliente19@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 20",
+    "customer_phone": "+5215500000020",
+    "customer_email": "cliente20@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 21",
+    "customer_phone": "+5215500000021",
+    "customer_email": "cliente21@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 22",
+    "customer_phone": "+5215500000022",
+    "customer_email": "cliente22@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 23",
+    "customer_phone": "+5215500000023",
+    "customer_email": "cliente23@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 24",
+    "customer_phone": "+5215500000024",
+    "customer_email": "cliente24@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 25",
+    "customer_phone": "+5215500000025",
+    "customer_email": "cliente25@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 26",
+    "customer_phone": "+5215500000026",
+    "customer_email": "cliente26@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 27",
+    "customer_phone": "+5215500000027",
+    "customer_email": "cliente27@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 28",
+    "customer_phone": "+5215500000028",
+    "customer_email": "cliente28@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 29",
+    "customer_phone": "+5215500000029",
+    "customer_email": "cliente29@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 30",
+    "customer_phone": "+5215500000030",
+    "customer_email": "cliente30@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 31",
+    "customer_phone": "+5215500000031",
+    "customer_email": "cliente31@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 32",
+    "customer_phone": "+5215500000032",
+    "customer_email": "cliente32@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 33",
+    "customer_phone": "+5215500000033",
+    "customer_email": "cliente33@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 34",
+    "customer_phone": "+5215500000034",
+    "customer_email": "cliente34@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 35",
+    "customer_phone": "+5215500000035",
+    "customer_email": "cliente35@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 36",
+    "customer_phone": "+5215500000036",
+    "customer_email": "cliente36@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 37",
+    "customer_phone": "+5215500000037",
+    "customer_email": "cliente37@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 38",
+    "customer_phone": "+5215500000038",
+    "customer_email": "cliente38@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 39",
+    "customer_phone": "+5215500000039",
+    "customer_email": "cliente39@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 40",
+    "customer_phone": "+5215500000040",
+    "customer_email": "cliente40@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 41",
+    "customer_phone": "+5215500000041",
+    "customer_email": "cliente41@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 42",
+    "customer_phone": "+5215500000042",
+    "customer_email": "cliente42@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 43",
+    "customer_phone": "+5215500000043",
+    "customer_email": "cliente43@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 44",
+    "customer_phone": "+5215500000044",
+    "customer_email": "cliente44@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 45",
+    "customer_phone": "+5215500000045",
+    "customer_email": "cliente45@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 46",
+    "customer_phone": "+5215500000046",
+    "customer_email": "cliente46@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 47",
+    "customer_phone": "+5215500000047",
+    "customer_email": "cliente47@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 48",
+    "customer_phone": "+5215500000048",
+    "customer_email": "cliente48@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 49",
+    "customer_phone": "+5215500000049",
+    "customer_email": "cliente49@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 50",
+    "customer_phone": "+5215500000050",
+    "customer_email": "cliente50@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 51",
+    "customer_phone": "+5215500000051",
+    "customer_email": "cliente51@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 52",
+    "customer_phone": "+5215500000052",
+    "customer_email": "cliente52@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 53",
+    "customer_phone": "+5215500000053",
+    "customer_email": "cliente53@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 54",
+    "customer_phone": "+5215500000054",
+    "customer_email": "cliente54@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 55",
+    "customer_phone": "+5215500000055",
+    "customer_email": "cliente55@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 56",
+    "customer_phone": "+5215500000056",
+    "customer_email": "cliente56@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 57",
+    "customer_phone": "+5215500000057",
+    "customer_email": "cliente57@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 58",
+    "customer_phone": "+5215500000058",
+    "customer_email": "cliente58@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 59",
+    "customer_phone": "+5215500000059",
+    "customer_email": "cliente59@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 60",
+    "customer_phone": "+5215500000060",
+    "customer_email": "cliente60@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 61",
+    "customer_phone": "+5215500000061",
+    "customer_email": "cliente61@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 62",
+    "customer_phone": "+5215500000062",
+    "customer_email": "cliente62@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 63",
+    "customer_phone": "+5215500000063",
+    "customer_email": "cliente63@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 64",
+    "customer_phone": "+5215500000064",
+    "customer_email": "cliente64@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 65",
+    "customer_phone": "+5215500000065",
+    "customer_email": "cliente65@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 66",
+    "customer_phone": "+5215500000066",
+    "customer_email": "cliente66@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 67",
+    "customer_phone": "+5215500000067",
+    "customer_email": "cliente67@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 68",
+    "customer_phone": "+5215500000068",
+    "customer_email": "cliente68@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 69",
+    "customer_phone": "+5215500000069",
+    "customer_email": "cliente69@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 70",
+    "customer_phone": "+5215500000070",
+    "customer_email": "cliente70@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 71",
+    "customer_phone": "+5215500000071",
+    "customer_email": "cliente71@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 72",
+    "customer_phone": "+5215500000072",
+    "customer_email": "cliente72@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 73",
+    "customer_phone": "+5215500000073",
+    "customer_email": "cliente73@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 74",
+    "customer_phone": "+5215500000074",
+    "customer_email": "cliente74@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 75",
+    "customer_phone": "+5215500000075",
+    "customer_email": "cliente75@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 76",
+    "customer_phone": "+5215500000076",
+    "customer_email": "cliente76@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 77",
+    "customer_phone": "+5215500000077",
+    "customer_email": "cliente77@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 78",
+    "customer_phone": "+5215500000078",
+    "customer_email": "cliente78@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 79",
+    "customer_phone": "+5215500000079",
+    "customer_email": "cliente79@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 80",
+    "customer_phone": "+5215500000080",
+    "customer_email": "cliente80@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 81",
+    "customer_phone": "+5215500000081",
+    "customer_email": "cliente81@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 82",
+    "customer_phone": "+5215500000082",
+    "customer_email": "cliente82@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 83",
+    "customer_phone": "+5215500000083",
+    "customer_email": "cliente83@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 84",
+    "customer_phone": "+5215500000084",
+    "customer_email": "cliente84@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 85",
+    "customer_phone": "+5215500000085",
+    "customer_email": "cliente85@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 86",
+    "customer_phone": "+5215500000086",
+    "customer_email": "cliente86@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 87",
+    "customer_phone": "+5215500000087",
+    "customer_email": "cliente87@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 88",
+    "customer_phone": "+5215500000088",
+    "customer_email": "cliente88@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 89",
+    "customer_phone": "+5215500000089",
+    "customer_email": "cliente89@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 90",
+    "customer_phone": "+5215500000090",
+    "customer_email": "cliente90@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 91",
+    "customer_phone": "+5215500000091",
+    "customer_email": "cliente91@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 92",
+    "customer_phone": "+5215500000092",
+    "customer_email": "cliente92@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 93",
+    "customer_phone": "+5215500000093",
+    "customer_email": "cliente93@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 94",
+    "customer_phone": "+5215500000094",
+    "customer_email": "cliente94@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 95",
+    "customer_phone": "+5215500000095",
+    "customer_email": "cliente95@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 96",
+    "customer_phone": "+5215500000096",
+    "customer_email": "cliente96@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 97",
+    "customer_phone": "+5215500000097",
+    "customer_email": "cliente97@test.mx",
+    "payment_method": "cash",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 98",
+    "customer_phone": "+5215500000098",
+    "customer_email": "cliente98@test.mx",
+    "payment_method": "spei",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 99",
+    "customer_phone": "+5215500000099",
+    "customer_email": "cliente99@test.mx",
+    "payment_method": "oxxo",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  },
+  {
+    "tenant_slug": "demo",
+    "location_id": "00000000-0000-0000-0000-000000000001",
+    "customer_name": "Cliente 100",
+    "customer_phone": "+5215500000100",
+    "customer_email": "cliente100@test.mx",
+    "payment_method": "bank_transfer",
+    "items": [
+      {
+        "product_id": "00000000-0000-0000-0000-000000000001",
+        "quantity": 1,
+        "modifier_option_ids": []
+      }
+    ]
+  }
+]

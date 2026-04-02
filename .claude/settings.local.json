@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(node_modules/.bin/tsc --noEmit)",
+      "Bash(node -e \"const pkg = require\\(''./node_modules/@tanstack/react-query/package.json''\\); console.log\\(pkg.version\\)\")"
+    ]
+  }
+}

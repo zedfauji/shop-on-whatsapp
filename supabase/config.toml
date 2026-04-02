@@ -1,0 +1,157 @@
+# =============================================================================
+# Supabase Project Configuration — Project Tapatío Cloud
+# Generated for: WhatsApp POS multi-tenant SaaS (Mexico)
+# =============================================================================
+
+[api]
+enabled = true
+# Port to use for the local API server.
+port = 54321
+# Schemas to expose in the API. Tables, Views, and Stored Procedures in these
+# schemas will get API routes. public and storage are always included.
+schemas = ["public", "graphql_public"]
+# Extra schemas to add to the search_path of every request.
+extra_search_path = ["public", "extensions"]
+# Maximum number of rows to return per request. Lower limit helps with performance.
+max_rows = 1000
+
+[api.tls]
+enabled = false
+
+[db]
+# Port to use for the local database URL.
+port = 54322
+# Port used by db diff command to initialise the shadow database.
+shadow_port = 54320
+# The database major version to use. This has to be the same as your remote
+# database's. Run `SHOW server_version;` on the remote database to check.
+major_version = 15
+
+[db.pooler]
+enabled = false
+# Port to use for the local connection pooler.
+port = 54329
+# Specifies when a server connection can be reused by other clients.
+# Configure one of the supported pooler modes: `transaction`, `session`.
+pool_mode = "transaction"
+# How many server connections to allow per user/database pair.
+default_pool_size = 20
+# Maximum number of client connections allowed.
+max_client_conn = 100
+
+[realtime]
+enabled = true
+# Bind realtime via either IPv4 or IPv6. (default: IPv6)
+ip_version = "IPv6"
+# The maximum length in bytes of HTTP request headers. (default: 4096)
+max_header_length = 4096
+
+[studio]
+enabled = true
+# Port to use for Supabase Studio.
+port = 54323
+# External URL of the API server that frontend connects to.
+api_url = "http://127.0.0.1"
+# OpenAI API Key to use for Supabase AI features in Studio.
+openai_api_key = "env(OPENAI_API_KEY)"
+
+[inbucket]
+enabled = true
+# Port to use for the email testing server web interface.
+port = 54324
+smtp_port = 54325
+pop3_port = 54326
+
+[storage]
+enabled = true
+# The maximum file size allowed (e.g. "5MB", "500KB").
+file_size_limit = "50MiB"
+
+[storage.image_transformation]
+enabled = true
+
+[auth]
+enabled = true
+# The base URL of the API server.
+site_url = "http://localhost:3000"
+# A list of *exact* URLs that auth providers are permitted to redirect to post
+# authentication. Wildcards are not allowed.
+additional_redirect_urls = [
+  "http://localhost:3000/auth/callback",
+  "https://tapatiocloud.mx/auth/callback"
+]
+# How long tokens are valid for, in seconds. Defaults to 3600 (1 hour), maximum
+# 604800 (1 week).
+jwt_expiry = 3600
+# Allow/disallow new user signups to the project.
+enable_signup = true
+# Allow/disallow anonymous sign-ins to your project.
+enable_anonymous_sign_ins = false
+# Allow/disallow testing manual linking of accounts.
+enable_manual_linking = false
+# Minimum password length.
+minimum_password_length = 8
+# Passwords shorter than this value will not be accepted on signup or password
+# update.
+password_requirements = ""
+
+[auth.email]
+# Allow/disallow new user signups via email to the project.
+enable_signup = true
+# If enabled, a user will be required to confirm any email change on both the old,
+# and new email addresses. If disabled, only the new email is required to confirm.
+double_confirm_changes = true
+# If enabled, users need to confirm their email address before signing in.
+enable_confirmations = true
+# Controls the minimum amount of time that must pass before sending another signup
+# confirmation or password reset email.
+max_frequency = "1m0s"
+
+[auth.email.smtp]
+host = ""
+port = 25
+user = ""
+pass = ""
+admin_email = "admin@example.com"
+sender_name = "Tapatío Cloud"
+
+[auth.sms]
+enable_signup = false
+enable_confirmations = false
+template = "Tu código de verificación para Tapatío Cloud es {{ .Code }}"
+
+[auth.external.github]
+enabled = false
+client_id = "env(AUTH_EXTERNAL_GITHUB_CLIENT_ID)"
+secret = "env(AUTH_EXTERNAL_GITHUB_SECRET)"
+
+[auth.external.google]
+enabled = false
+client_id = "env(AUTH_EXTERNAL_GOOGLE_CLIENT_ID)"
+secret = "env(AUTH_EXTERNAL_GOOGLE_SECRET)"
+
+[analytics]
+enabled = false
+port = 54327
+vector_port = 54328
+# Configure one of the supported backends: `postgres`, `bigquery`.
+backend = "postgres"
+
+[functions]
+# Verify JWT signature for incoming Edge Function requests. Disable only for
+# public endpoints that do not require authentication.
+verify_jwt = true
+
+[functions.billing-aggregator]
+# Runs at 00:00 UTC on the 1st of every month.
+# Aggregates the previous month's usage and creates draft invoices.
+schedule = "0 0 1 * *"
+
+[experimental]
+# Configures Postgres storage engine to use OrioleDB (S3)
+orioledb_version = ""
+# Configures S3 import functionality for OrioleDB
+s3_host = "env(S3_HOST)"
+s3_region = "env(S3_REGION)"
+s3_access_key = "env(S3_ACCESS_KEY)"
+s3_secret_key = "env(S3_SECRET_KEY)"

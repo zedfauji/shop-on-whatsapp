@@ -1,0 +1,116 @@
+# =============================================================================
+# GitHub Actions — Deploy to Supabase
+# Project: Tapatío Cloud (WhatsApp POS)
+#
+# Triggers on push to main branch.
+# Steps:
+#   1. Run database migrations (supabase db push)
+#   2. Deploy all Edge Functions (supabase functions deploy --all)
+#
+# Required GitHub Secrets:
+#   SUPABASE_ACCESS_TOKEN  — Personal access token (Settings → API Tokens)
+#   SUPABASE_PROJECT_ID    — Project reference (short ID from project URL)
+# =============================================================================
+
+name: Deploy to Supabase
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:   # Allow manual trigger from GitHub Actions UI
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false  # Never cancel a running deployment mid-flight
+
+jobs:
+  # ---------------------------------------------------------------------------
+  # Job: deploy-database
+  # Applies any pending migrations to the production Supabase database.
+  # ---------------------------------------------------------------------------
+  deploy-database:
+    name: Push Database Migrations
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Supabase CLI
+        uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Run database migrations
+        run: supabase db push --linked
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+
+      - name: Link Supabase project
+        run: |
+          supabase link --project-ref "$SUPABASE_PROJECT_ID"
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_PROJECT_ID: ${{ secrets.SUPABASE_PROJECT_ID }}
+
+  # ---------------------------------------------------------------------------
+  # Job: deploy-functions
+  # Deploys all Supabase Edge Functions from supabase/functions/**.
+  # Runs after database migrations succeed.
+  # ---------------------------------------------------------------------------
+  deploy-functions:
+    name: Deploy Edge Functions
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: deploy-database
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Supabase CLI
+        uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Link Supabase project
+        run: |
+          supabase link --project-ref "$SUPABASE_PROJECT_ID"
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_PROJECT_ID: ${{ secrets.SUPABASE_PROJECT_ID }}
+
+      - name: Deploy all Edge Functions
+        run: supabase functions deploy --all
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_PROJECT_ID: ${{ secrets.SUPABASE_PROJECT_ID }}
+
+  # ---------------------------------------------------------------------------
+  # Job: notify
+  # Posts a deployment summary as a commit status.
+  # ---------------------------------------------------------------------------
+  notify:
+    name: Deployment Summary
+    runs-on: ubuntu-latest
+    needs: [deploy-database, deploy-functions]
+    if: always()
+
+    steps:
+      - name: Report deployment status
+        run: |
+          DB_STATUS="${{ needs.deploy-database.result }}"
+          FN_STATUS="${{ needs.deploy-functions.result }}"
+          echo "Database migration: $DB_STATUS"
+          echo "Edge Function deploy: $FN_STATUS"
+
+          if [ "$DB_STATUS" = "success" ] && [ "$FN_STATUS" = "success" ]; then
+            echo "Deployment SUCCEEDED."
+            exit 0
+          else
+            echo "Deployment FAILED. Check individual job logs."
+            exit 1
+          fi
